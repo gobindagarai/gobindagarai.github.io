@@ -3,7 +3,6 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
 
     <meta name="viewport"
@@ -17,19 +16,17 @@
 
     <link rel="stylesheet"
           href="{{ '/assets/css/style.css' | relative_url }}">
-
 </head>
 
 <body>
 
-    <!-- WEBSITE HEADER -->
+    <!-- HEADER -->
 
     <header class="site-header">
 
         <div class="header-inner">
 
-            <a class="site-name"
-               href="{{ '/' | relative_url }}">
+            <a class="site-name" href="{{ '/' | relative_url }}">
                 Gobinda Garai
             </a>
 
@@ -37,28 +34,29 @@
                 NUMERICAL ANALYSIS &amp; SCIENTIFIC COMPUTING
             </p>
 
-            <!-- NAVIGATION MENU -->
+            <!-- NAVIGATION BAR -->
 
             <nav class="site-nav" aria-label="Main navigation">
 
-               {% assign pages_list = "index.md,publications.md,teaching.md,conferences.md" | split: "," %}
+                <a href="{{ '/' | relative_url }}"
+                   {% if page.url == '/' %}class="active"{% endif %}>
+                    Home
+                </a>
 
-                {% for filename in pages_list %}
+                <a href="{{ '/publications.html' | relative_url }}"
+                   {% if page.url == '/publications.html' %}class="active"{% endif %}>
+                    Publications
+                </a>
 
-                    {% assign nav_page = site.pages | where: "path", filename | first %}
+                <a href="{{ '/teaching.html' | relative_url }}"
+                   {% if page.url == '/teaching.html' %}class="active"{% endif %}>
+                    Teaching
+                </a>
 
-                    {% if nav_page %}
-
-                    <a href="{{ nav_page.url | relative_url }}"
-                       {% if page.url == nav_page.url %}
-                       class="active" aria-current="page"
-                       {% endif %}>
-                        {{ nav_page.title }}
-                    </a>
-
-                    {% endif %}
-
-                {% endfor %}
+                <a href="{{ '/conferences.html' | relative_url }}"
+                   {% if page.url == '/conferences.html' %}class="active"{% endif %}>
+                    Talks &amp; Conferences
+                </a>
 
             </nav>
 
@@ -66,8 +64,7 @@
 
     </header>
 
-
-    <!-- MAIN PAGE CONTENT -->
+    <!-- PAGE CONTENT -->
 
     <main class="container">
 
@@ -75,8 +72,7 @@
 
     </main>
 
-
-    <!-- WEBSITE FOOTER -->
+    <!-- FOOTER -->
 
     <footer class="site-footer">
 
@@ -85,9 +81,7 @@
             Gobinda Garai | Academic Website
         </p>
 
-        <a href="https://github.com/gobindagarai">
-            GitHub
-        </a>
+        <a href="https://github.com/gobindagarai">GitHub</a>
 
     </footer>
 
