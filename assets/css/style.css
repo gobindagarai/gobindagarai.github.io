@@ -316,3 +316,33 @@ code {
 .container ol > li em {
     color: #475569;
 }
+
+
+/* =====================================
+   ACADEMIC QUOTATION
+   ===================================== */
+
+.academic-quote {
+    background: #f5f7fa;
+    border-left: 4px solid var(--primary);
+    border-radius: 6px;
+    padding: 25px 30px;
+    margin: 40px 0;
+}
+
+.academic-quote p {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-style: italic;
+    text-align: center;
+    color: var(--primary);
+    margin: 0 0 15px;
+}
+
+.academic-quote span {
+    display: block;
+    text-align: right;
+    color: var(--muted);
+    font-size: 15px;
+}
+
