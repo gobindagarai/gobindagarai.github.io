@@ -1,51 +1,123 @@
-
 ---
 layout: default
 title: Home
 ---
 
-# Dr. Gobinda Garai
-![Gobinda Garai](profile.jpg)
+<section class="profile-section">
 
-**Postdoctoral Researcher**
+    <aside class="profile-sidebar">
 
-Institute of Mathematics  
-Czech Academy of Sciences  
-Prague, Czech Republic
+        <img src="{{ '/profile.jpg' | relative_url }}"
+             alt="Gobinda Garai"
+             class="profile-photo">
+
+        <p>Prague, Czech Republic</p>
+
+        <div class="profile-links">
+
+            <a href="https://github.com/gobindagarai">
+                GitHub
+            </a>
+
+            <a href="mailto:{{ site.email }}">
+                Email
+            </a>
+
+        </div>
+
+    </aside>
+
+    <div class="profile-content">
+
+        <h1>Dr. Gobinda Garai</h1>
+
+        <p class="position">
+            Postdoctoral Researcher
+        </p>
+
+        <p class="affiliation">
+            Institute of Mathematics<br>
+            Czech Academy of Sciences<br>
+            Prague, Czech Republic
+        </p>
+
+        <h2>Welcome!</h2>
+
+        <p>
+            I am a researcher in numerical analysis and
+            scientific computing, with a particular interest
+            in the development, mathematical analysis and
+            efficient implementation of numerical algorithms
+            for partial differential equations.
+        </p>
+
+        <p>
+            My research connects mathematical theory,
+            numerical algorithms and scalable scientific
+            computing.
+        </p>
+
+    </div>
+
+</section>
 
 ---
 
-## About Me
-
-Welcome to my academic homepage!
-
-I am a researcher in numerical analysis and scientific computing,
-with a particular interest in the development, mathematical analysis,
-and efficient implementation of numerical algorithms for partial
-differential equations.
-
-My research connects mathematical theory, numerical algorithms,
-and high-performance scientific computing.
-
 ## Research Interests
 
-- **Domain Decomposition Methods:** Schwarz methods, adaptive BDDC,
-  and scalable preconditioners.
+<div class="research-grid">
 
-- **Parallel-in-Time Methods:** Parareal, ParaDiag, and waveform
-  relaxation algorithms.
+    <div class="research-card">
+        <h3>Domain Decomposition Methods</h3>
+        <p>
+            Schwarz methods, adaptive BDDC,
+            coarse spaces and scalable preconditioners.
+        </p>
+    </div>
 
-- **Finite Element Methods:** Unfitted finite element methods,
-  extrapolation techniques, and a posteriori error analysis.
+    <div class="research-card">
+        <h3>Parallel-in-Time Methods</h3>
+        <p>
+            Parareal, ParaDiag and waveform
+            relaxation algorithms.
+        </p>
+    </div>
 
-- **PDE-Constrained Optimization:** Numerical methods for
-  optimal control problems.
+    <div class="research-card">
+        <h3>Finite Element Methods</h3>
+        <p>
+            Unfitted finite element methods,
+            extrapolation and a posteriori error analysis.
+        </p>
+    </div>
 
-- **Scientific Machine Learning:** Physics-informed neural networks
-  and mathematically certified learning algorithms.
+    <div class="research-card">
+        <h3>Scientific Machine Learning</h3>
+        <p>
+            Physics-informed neural networks,
+            domain decomposition and error certification.
+        </p>
+    </div>
 
-- **Numerical Linear Algebra:** Iterative solvers, multigrid,
-  and preconditioning techniques.
+    <div class="research-card">
+        <h3>PDE-Constrained Optimization</h3>
+        <p>
+            Numerical algorithms and scalable
+            solvers for optimal control problems.
+        </p>
+    </div>
+
+    <div class="research-card">
+        <h3>Numerical Linear Algebra</h3>
+        <p>
+            Iterative solvers, multigrid methods
+            and preconditioning techniques.
+        </p>
+    </div>
+
+</div>
+
+---
 
 ## Academic Background
 
@@ -55,11 +127,10 @@ and high-performance scientific computing.
 | M.Sc. in Mathematics | NIT Rourkela |
 | B.Sc. in Mathematics (Honours) | Midnapore College |
 
+---
+
 ## Explore My Website
 
-- [Research](research.html)
-- [Publications](publications.html)
-- [Teaching](teaching.html)
-- [Conferences](conferences.html)
-- [GitHub Profile](https://github.com/gobindagarai)
-
+Learn more about my [research]({% link research.md %}),
+[publications]({% link publications.md %}) and
+[teaching activities]({% link teaching.md %}).
