@@ -2,6 +2,7 @@
 ---
 layout: default
 title: Talks & Conferences
+permalink: /conferences.html
 ---
 
 # Talks & Conferences
