@@ -15,12 +15,12 @@ title: Home
 
         <div class="profile-links">
 
-            <a href="https://github.com/gobindagarai">
-                GitHub
-            </a>
-
             <a href="mailto:{{ site.email }}">
                 Email
+            </a>
+
+            <a href="https://github.com/gobindagarai">
+                GitHub
             </a>
 
         </div>
@@ -41,20 +41,32 @@ title: Home
             Prague, Czech Republic
         </p>
 
-        <h2>Welcome!</h2>
+        <h2>About Me</h2>
 
         <p>
-            I am a researcher in numerical analysis and
-            scientific computing, with a particular interest
-            in the development, mathematical analysis and
-            efficient implementation of numerical algorithms
-            for partial differential equations.
+            Welcome to my academic homepage!
+            I am currently a postdoctoral researcher at the
+            Institute of Mathematics, Czech Academy of Sciences
+            (CAS), Prague, where I am working with
+            Dr. Jakub Šístek and Dr. Tomáš Vejchodský.
         </p>
 
         <p>
-            My research connects mathematical theory,
-            numerical algorithms and scalable scientific
-            computing.
+            Previously, I held a postdoctoral position at
+            the Indian Institute of Science Education and
+            Research (IISER) Thiruvananthapuram, India,
+            in the research group of Dr. Nagaiah Chamakuri.
+            I completed my Ph.D. in Mathematics at
+            IIT Bhubaneswar, India, under the supervision
+            of Dr. Bankim C. Mandal.
+        </p>
+
+        <p>
+            My research focuses on the development,
+            mathematical analysis, and efficient implementation
+            of numerical algorithms for partial differential
+            equations, with particular emphasis on scalable
+            solvers and scientific computing.
         </p>
 
     </div>
@@ -102,8 +114,8 @@ title: Home
     <div class="research-card">
         <h3>PDE-Constrained Optimization</h3>
         <p>
-            Numerical algorithms and scalable
-            solvers for optimal control problems.
+            Numerical algorithms and scalable solvers
+            for optimal control problems.
         </p>
     </div>
 
@@ -119,18 +131,7 @@ title: Home
 
 ---
 
-## Academic Background
+## Recent News
 
-| Degree | Institution |
-|--------|-------------|
-| Ph.D. in Mathematics | IIT Bhubaneswar |
-| M.Sc. in Mathematics | NIT Rourkela |
-| B.Sc. in Mathematics (Honours) | Midnapore College |
-
----
-
-## Explore My Website
-
-Learn more about my [research]({% link research.md %}),
-[publications]({% link publications.md %}) and
-[teaching activities]({% link teaching.md %}).
+<!-- Add recent publications, conference talks,
+     research visits and academic activities here. -->
