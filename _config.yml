@@ -1,14 +1,15 @@
 title: Gobinda Garai
 email: garai@math.cas.cz
 description: "Truth is much too complicated to allow anything but approximations. - John von Neumann"
+
 baseurl: ""
 url: "https://gobindagarai.github.io"
+
 theme: minima
 
 header_pages:
   - index.md
-  - about.md
-  - research.md
   - publications.md
   - teaching.md
   - conferences.md
+
