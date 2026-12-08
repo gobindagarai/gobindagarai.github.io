@@ -13,7 +13,35 @@ title: Home
 
         <p>Prague, Czech Republic</p>
 
-        <div class="profile-links">
+        
+<div class="profile-links">
+
+    <a href="mailto:{{ site.email }}">
+        Email
+    </a>
+
+    <a href="https://scholar.google.com/citations?user=shl2izoAAAAJ&hl=en"
+       target="_blank" rel="noopener noreferrer">
+        Google Scholar
+    </a>
+
+    <a href="https://orcid.org/0000-0002-0406-0989"
+       target="_blank" rel="noopener noreferrer">
+        ORCID
+    </a>
+
+    <a href="https://github.com/gobindagarai"
+       target="_blank" rel="noopener noreferrer">
+        GitHub
+    </a>
+
+    <a href="https://www.researchgate.net/profile/Gobinda-Garai"
+       target="_blank" rel="noopener noreferrer">
+        ResearchGate
+    </a>
+
+</div>
+
 
             <a href="mailto:{{ site.email }}">
                 Email
