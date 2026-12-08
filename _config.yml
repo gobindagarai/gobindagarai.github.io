@@ -1,3 +1,4 @@
+
 title: Gobinda Garai
 email: garai@math.cas.cz
 description: "Truth is much too complicated to allow anything but approximations. - John von Neumann"
@@ -13,3 +14,35 @@ header_pages:
   - teaching.md
   - conferences.md
 
+defaults:
+  - scope:
+      path: "index.md"
+      type: "pages"
+    values:
+      layout: default
+      title: Home
+      permalink: /
+
+  - scope:
+      path: "publications.md"
+      type: "pages"
+    values:
+      layout: default
+      title: Publications
+      permalink: /publications.html
+
+  - scope:
+      path: "teaching.md"
+      type: "pages"
+    values:
+      layout: default
+      title: Teaching
+      permalink: /teaching.html
+
+  - scope:
+      path: "conferences.md"
+      type: "pages"
+    values:
+      layout: default
+      title: "Talks & Conferences"
+      permalink: /conferences.html
