@@ -5,6 +5,7 @@ title: Home
 ---
 
 # Dr. Gobinda Garai
+![Gobinda Garai](profile.jpg)
 
 **Postdoctoral Researcher**
 
