@@ -1,3 +1,4 @@
+
 ---
 layout: default
 title: Home
@@ -5,34 +6,59 @@ title: Home
 
 # Dr. Gobinda Garai
 
-Postdoctoral Researcher in Numerical Analysis  
+**Postdoctoral Researcher**
 
-Welcome to my academic webpage.
+Institute of Mathematics  
+Czech Academy of Sciences  
+Prague, Czech Republic
+
+---
+
+## About Me
+
+Welcome to my academic homepage!
+
+I am a researcher in numerical analysis and scientific computing,
+with a particular interest in the development, mathematical analysis,
+and efficient implementation of numerical algorithms for partial
+differential equations.
+
+My research connects mathematical theory, numerical algorithms,
+and high-performance scientific computing.
 
 ## Research Interests
-- Domain Decomposition Methods
-- Adaptive BDDC
-- Parallel-in-Time Algorithms
-- PDE-Constrained Optimization
-- Physics-Informed Neural Networks
 
-- 
-## Current Research
+- **Domain Decomposition Methods:** Schwarz methods, adaptive BDDC,
+  and scalable preconditioners.
 
-My research focuses on the development and mathematical analysis
-of efficient numerical methods for partial differential equations.
+- **Parallel-in-Time Methods:** Parareal, ParaDiag, and waveform
+  relaxation algorithms.
 
-### Main Research Areas
+- **Finite Element Methods:** Unfitted finite element methods,
+  extrapolation techniques, and a posteriori error analysis.
 
-- Domain Decomposition Methods
-- Parallel-in-Time Algorithms
-- Finite Element Methods
-- PDE-Constrained Optimization
-- Scientific Machine Learning
+- **PDE-Constrained Optimization:** Numerical methods for
+  optimal control problems.
 
-### Research Philosophy
+- **Scientific Machine Learning:** Physics-informed neural networks
+  and mathematically certified learning algorithms.
 
-I am interested in connecting mathematical theory,
-numerical algorithms and efficient computational implementations.
+- **Numerical Linear Algebra:** Iterative solvers, multigrid,
+  and preconditioning techniques.
 
-[Visit my GitHub profile](https://github.com/gobindagarai)
+## Academic Background
+
+| Degree | Institution |
+|--------|-------------|
+| Ph.D. in Mathematics | IIT Bhubaneswar |
+| M.Sc. in Mathematics | NIT Rourkela |
+| B.Sc. in Mathematics (Honours) | Midnapore College |
+
+## Explore My Website
+
+- [Research](research.html)
+- [Publications](publications.html)
+- [Teaching](teaching.html)
+- [Conferences](conferences.html)
+- [GitHub Profile](https://github.com/gobindagarai)
+
