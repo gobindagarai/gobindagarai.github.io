@@ -1,8 +1,5 @@
 
 ---
-layout: default
-title: Home
-permalink: /
 ---
 
 <section class="profile-section">
