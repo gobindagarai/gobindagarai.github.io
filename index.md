@@ -124,3 +124,14 @@ permalink: /
 - **June–July 2026:** Presented a poster on Space-Time
   Additive Schwarz Preconditioners for Optimal Control
   of the Heat Equation at Equadiff 2026, Prague.
+
+  ---
+
+<div class="academic-quote">
+  <p>
+    “Truth is much too complicated to allow anything
+    but approximations.”
+  </p>
+
+  <span>— John von Neumann</span>
+</div>
